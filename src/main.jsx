@@ -8,7 +8,7 @@ import AuthProvider from "./context/auth/Provider";
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <AuthProvider>
-      <BrowserRouter basename="/triple_individual">
+      <BrowserRouter basename="/react-router">
         <App />
       </BrowserRouter>
     </AuthProvider>
