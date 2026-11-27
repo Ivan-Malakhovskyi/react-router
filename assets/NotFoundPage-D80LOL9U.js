@@ -1,0 +1,1 @@
+import{c as e,o as t}from"./index-DCPbfzus.js";var n=t(),r=()=>(0,n.jsxs)(`div`,{children:[(0,n.jsx)(`h1`,{children:`NotFoundPage`}),(0,n.jsx)(e,{to:`/`,children:`Back to the home`})]});export{r as default};

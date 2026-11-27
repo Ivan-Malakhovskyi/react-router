@@ -1,0 +1,1 @@
+import{m as e,o as t}from"./index-DCPbfzus.js";e();var n=t(),r=()=>(0,n.jsxs)(`div`,{children:[` `,(0,n.jsx)(`h3`,{children:`Додати відгук`})]}),i=()=>(0,n.jsx)(r,{});export{i as default};
