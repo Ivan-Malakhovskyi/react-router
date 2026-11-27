@@ -9,7 +9,7 @@ const doAlias = (path = "") => fileURLToPath(new URL(path, import.meta.url));
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/react-router",
+  base: "/react-router/",
   resolve: {
     alias: {
       "@": doAlias("./src"),
